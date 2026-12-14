@@ -1,0 +1,37 @@
+{
+  "WebPage": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://example.com/hr-software-for-500-employees-india/#webpage",
+    "url": "https://example.com/hr-software-for-500-employees-india/",
+    "name": "HR Software for 500 Employees in India",
+    "description": "Evaluate HR software for a 500-employee organisation in India, including payroll, attendance, workforce management, security and implementation requirements.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/"
+    },
+    "about": {
+      "@type": "Thing",
+      "name": "Human Resource Management Software"
+    },
+    "audience": {
+      "@type": "BusinessAudience",
+      "audienceType": "HR Directors and Chief Human Resources Officers evaluating HR software in India"
+    }
+  },
+  "ConditionalSoftwareApplication": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "[Verified product name]",
+    "url": "[Verified product URL]",
+    "applicationCategory": "BusinessApplication",
+    "description": "[Verified product description]",
+    "provider": {
+      "@type": "Organization",
+      "name": "[Verified company name]",
+      "url": "[Verified company URL]"
+    }
+  }
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Portfolio pages send noindex; allow crawling so crawlers can see it.
