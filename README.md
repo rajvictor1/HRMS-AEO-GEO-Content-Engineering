@@ -14,4 +14,10 @@ Landing page, business brief, intent and entity mapping, source and claim regist
 `python3 -m http.server 8000` then open http://localhost:8000.
 
 ## Deployment
-Vercel deployment link will be recorded after verification.
+Live showcase: https://hrms-aeo-geo-content-engineering.vercel.app
+
+- [Landing page](https://hrms-aeo-geo-content-engineering.vercel.app/hr-software-for-500-employees-india/)
+- [Engineering report](https://hrms-aeo-geo-content-engineering.vercel.app/report.html)
+- [Vercel dashboard](https://vercel.com/homeo-clinic/hrms-aeo-geo-content-engineering)
+
+See [REPORT.md](REPORT.md), [original landing copy](landing-page.md), [schema templates](docs/schema-templates.json), [measurement CSV](docs/ai-measurement.csv) and [MIT license](LICENSE). Vercel reported READY for commit 8be6dc8; browser, accessibility, source and CRM validation remain pending. The report is a structured transcription of the original analysis, not a verbatim archival copy.
